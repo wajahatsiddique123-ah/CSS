@@ -1,0 +1,55 @@
+td
+{
+    height: 40px;
+    width: 40px;
+    text-align: center;
+
+}
+.number
+{
+   line-height: 0px;
+}
+.name
+{
+    line-height: 0px;
+}
+.category1
+{
+    background-color: rgb(72, 245, 66);
+}
+.category2
+{
+    background-color: rgb(245, 66, 170);
+}
+.category3
+{
+    background-color: rgb(245, 102, 66);
+}
+.category4
+{
+    background-color: rgb(245, 215, 66);
+}
+.category5
+{
+    background-color: rgb(66, 141, 245);
+}
+.category6
+{
+    background-color: rgb(66, 78, 245);
+}
+.category7
+{
+    background-color: rgb(66, 245, 182);
+}
+.category8
+{
+    background-color: rgb(168, 50, 160);
+}
+.category9
+{
+    background-color: gray;
+}
+h1
+{
+    font-size: 40px;
+}
